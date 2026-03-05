@@ -1,0 +1,10 @@
+pusta88-site
+├── index.html          ← 首页
+├── style.css           ← 全局样式
+├── blog                ← Blog 文章文件夹
+│   ├── online-casino-philippines.html
+│   ├── jili-slot-review.html
+│   └── baccarat-strategy.html
+└── assets              ← 图片、图标等
+    ├── logo.png
+    └── banner.jpg
